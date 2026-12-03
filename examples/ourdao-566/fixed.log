@@ -1,0 +1,22 @@
+(node:13) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+✔ member-only guard redirects a non-member (2.041925ms)
+✔ member-only guard uses a custom member destination (0.449327ms)
+✔ member-only guard uses a custom disconnected destination (0.414687ms)
+✔ member-only guard waits while a disconnected wallet is restoring (0.468677ms)
+✔ member-only guard leaves membership read failures on the current page (1.365119ms)
+✔ member-only guard honors a waived membership check (0.280887ms)
+✔ member-only guard allows members to stay (0.353866ms)
+✔ registration guard redirects a connected member (0.449629ms)
+✔ registration guard waits while membership is loading (0.445903ms)
+✔ registration guard keeps a non-member on the page (0.74976ms)
+✔ registration guard keeps a disconnected visitor on the page (0.360756ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 155.506069
