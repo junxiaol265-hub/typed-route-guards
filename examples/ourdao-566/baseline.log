@@ -1,0 +1,112 @@
+(node:13) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+✖ member-only guard redirects a non-member (2.771911ms)
+✖ member-only guard uses a custom member destination (0.449998ms)
+✖ member-only guard uses a custom disconnected destination (0.50479ms)
+✔ member-only guard waits while a disconnected wallet is restoring (0.471ms)
+✔ member-only guard leaves membership read failures on the current page (1.415484ms)
+✔ member-only guard honors a waived membership check (0.254258ms)
+✔ member-only guard allows members to stay (0.2416ms)
+✖ registration guard redirects a connected member (0.391122ms)
+✔ registration guard waits while membership is loading (0.27569ms)
+✔ registration guard keeps a non-member on the page (0.251283ms)
+✔ registration guard keeps a disconnected visitor on the page (0.307617ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 7
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.212089
+
+✖ failing tests:
+
+test at guards.test.mjs:66:3
+✖ member-only guard redirects a non-member (2.771911ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   '/register'
+  + ]
+  - []
+  
+      at expectRedirect (file://guards.test.mjs:44:14)
+      at TestContext.<anonymous> (file://guards.test.mjs:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '/register' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at guards.test.mjs:66:3
+✖ member-only guard uses a custom member destination (0.449998ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   '/join'
+  + ]
+  - []
+  
+      at expectRedirect (file://guards.test.mjs:44:14)
+      at TestContext.<anonymous> (file://guards.test.mjs:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '/join' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at guards.test.mjs:66:3
+✖ member-only guard uses a custom disconnected destination (0.50479ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   '/welcome'
+  + ]
+  - []
+  
+      at expectRedirect (file://guards.test.mjs:44:14)
+      at TestContext.<anonymous> (file://guards.test.mjs:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '/welcome' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at guards.test.mjs:84:3
+✖ registration guard redirects a connected member (0.391122ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   '/dashboard'
+  + ]
+  - []
+  
+      at expectRedirect (file://guards.test.mjs:44:14)
+      at TestContext.<anonymous> (file://guards.test.mjs:90:25)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '/dashboard' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
